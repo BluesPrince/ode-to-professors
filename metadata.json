@@ -1,0 +1,6 @@
+{
+  "name": "DR. C - FM EXPLORER (Fibonacci Version)",
+  "description": "An advanced, interactive browser-based 2-Operator FM Synthesizer with Fibonacci scale constraints, a Golden Spiral particle visualizer, and automated Ghost Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
